@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.meditrack.app-merged_res-32:/layout_activity_dashboard.xml.flat",
+        "source": "com.meditrack.app-main-34:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_set_reminder.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_set_reminder.xml"
+    },
+    {
+        "merged": "com.meditrack.app-merged_res-32:/drawable_bg_medicine.jpg.flat",
+        "source": "com.meditrack.app-main-34:/drawable/bg_medicine.jpg"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_login_register.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_login_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_add_medicine.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\drawable_ic_pill_logo.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\drawable\\ic_pill_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\drawable_bg_badge_missed.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\drawable\\bg_badge_missed.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_item_schedule.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\item_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_medicine_history.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_medicine_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\drawable_bg_badge_taken.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\drawable\\bg_badge_taken.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_user_profile.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_user_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-merged_res-32:\\layout_activity_daily_schedule.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\8.4\\com.meditrack.app-main-34:\\layout\\activity_daily_schedule.xml"
+    }
+]
